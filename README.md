@@ -40,15 +40,15 @@ Here are the technologies I work with most frequently:
 
 Here are a few projects I'm particularly proud of:
 
-🟢 **[Cipher Chat](link-to-repo)**
+🟢 **[Cipher Chat](https://cipherchatroom.vercel.app/)**
 A client-side end-to-end encrypted messaging platform featuring ephemeral state management. Built with a zero-knowledge security architecture and real-time WebSocket implementation for secure, instantaneous communication.
-* **Tech:** MERN Stack, WebSockets, End-to-End Encryption
+* **Tech:** MERN Stack, WebSockets, AES Encryption
 
-🟢 **[Zap-Wallet](link-to-repo)**
+🟢 **[Zap-Wallet](https://zap--wallet.vercel.app/)**
 A comprehensive web-based digital wallet management application designed to handle secure user transactions. It utilizes atomic database transactions to ensure absolute data integrity during financial transfers.
 * **Tech:** MongoDB, Express.js, React, Node.js
 
-🟢 **[Serverless Blogging Platform](link-to-repo)**
+🟢 **[Serverless Blogging Platform](https://mediumpl.vercel.app/)**
 An edge-first, serverless blogging application engineered for high speed and low latency. 
 * **Tech:** Hono, Cloudflare Workers, Neon PostgreSQL
 
@@ -66,5 +66,5 @@ An edge-first, serverless blogging application engineered for high speed and low
 ---
 
 ### 🔗 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-URL/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](YOUR-PORTFOLIO-LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/princelohiya/)
+
