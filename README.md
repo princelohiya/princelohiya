@@ -8,7 +8,7 @@ I focus on building, refactoring, and deploying high-performance web architectur
 
 * 🔭 I’m currently building edge-first serverless applications and high-performance web architectures.
 * 🌱 I’m continually learning and leveraging AI tools for project prototyping, technical learning, and workflow automation.
-* 💻 Previously: Web Development Intern at Pixler IT Solution.
+* 💻 Previously: Full stack developer Intern at Pixler IT Solution.
 * 🎯 I'm actively looking for full-stack developer roles!
 * 📫 Reach out to me: [Add your email or LinkedIn link here]
 
